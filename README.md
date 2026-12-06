@@ -30,7 +30,20 @@ You choose the type of request (access, rectification, erasure, restriction, por
 
 > This tool supports, but does not replace, legal assessment. The one-month period is a maximum: reply earlier whenever you can.
 
-## How to run
+## Try it in your browser
+
+**Live version:** https://eld997.github.io/gdpr-deadline-calculator/
+
+The web version runs the same Python code directly in the browser with [PyScript](https://pyscript.net/), so there is no server and nothing you enter leaves your device. The first load takes a few seconds while Python starts.
+
+How it is built:
+
+- `gdpr_deadline.py` holds all the legal logic and is shared by the command-line and web versions.
+- `index.html` is the page (form and styling).
+- `main.py` connects the form to the functions in `gdpr_deadline.py`.
+- `pyscript.json` tells PyScript to load `gdpr_deadline.py` into the browser.
+
+## How to run on the command line
 
 Requires Python 2.7 or Python 3. No external packages.
 
